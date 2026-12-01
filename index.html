@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IcyPenguin — Legal &amp; Support | PixelFrost</title>
+  <style>
+    :root {
+      --bg: #0b1422;
+      --card: #122036;
+      --border: #233b5c;
+      --text: #eaf4ff;
+      --muted: #9eb7d4;
+      --accent: #55d6ff;
+      --accent-hover: #8be5ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: radial-gradient(circle at top, #132845 0%, var(--bg) 65%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .container {
+      max-width: 680px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      letter-spacing: 0.3px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      color: var(--accent);
+      border: 1px solid var(--border);
+      background: rgba(85, 214, 255, 0.08);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .lang-toggle {
+      display: inline-flex;
+      gap: 6px;
+    }
+    .lang-toggle button {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #061320;
+      border-color: var(--accent);
+    }
+    p { color: var(--muted); margin: 0 0 20px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 22px 0;
+    }
+    .card-link {
+      display: block;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      color: var(--text);
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .card-link:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .card-link strong {
+      display: block;
+      font-size: 1.05rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .card-link span {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .links {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      margin-top: 18px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .links a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 14px;
+    }
+    .links a:hover { color: var(--accent-hover); text-decoration: underline; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 22px;
+      font-size: 0.82rem;
+      color: #6f89a8;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">PixelFrost &bull; com.pixelfrost.icypenguin</div>
+    <div class="header">
+      <h1>IcyPenguin</h1>
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-tr" onclick="setLang('tr')">TR</button>
+      </div>
+    </div>
+
+    <section id="content-en">
+      <p>Official legal documentation and player support portal for <strong>IcyPenguin</strong>, developed and published by <strong>PixelFrost</strong>.</p>
+      <div class="cards">
+        <a class="card-link" href="privacy.html">
+          <strong>Privacy Policy</strong>
+          <span>How data, analytics, crash reports, ads, and purchases are handled.</span>
+        </a>
+        <a class="card-link" href="terms.html">
+          <strong>Terms of Service</strong>
+          <span>Rules for playing IcyPenguin, virtual currency, and in-app purchases.</span>
+        </a>
+      </div>
+      <div class="links">
+        <div><strong>Support Email:</strong> <a href="mailto:pixelfrostgamesofficial@gmail.com">pixelfrostgamesofficial@gmail.com</a></div>
+        <div style="margin-top: 8px;">
+          <strong>Official Channels:</strong>
+          <a href="https://www.instagram.com/pixelfrostgamesofficial/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@PixeIFrost" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.tiktok.com/@pixelfrostofficial" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="content-tr" class="hidden">
+      <p><strong>PixelFrost</strong> tarafından geliştirilen ve yayınlanan <strong>IcyPenguin</strong> oyununun resmi yasal belgeleri ve oyuncu destek sayfası.</p>
+      <div class="cards">
+        <a class="card-link" href="privacy.html?lang=tr">
+          <strong>Gizlilik Politikası</strong>
+          <span>Verilerin, analitiklerin, çökme raporlarının, reklamların ve satın almaların nasıl işlendiği.</span>
+        </a>
+        <a class="card-link" href="terms.html?lang=tr">
+          <strong>Kullanım Koşulları</strong>
+          <span>Oyun kuralları, sanal para birimleri ve uygulama içi satın alma şartları.</span>
+        </a>
+      </div>
+      <div class="links">
+        <div><strong>Destek E-postası:</strong> <a href="mailto:pixelfrostgamesofficial@gmail.com">pixelfrostgamesofficial@gmail.com</a></div>
+        <div style="margin-top: 8px;">
+          <strong>Resmi Hesaplar:</strong>
+          <a href="https://www.instagram.com/pixelfrostgamesofficial/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.youtube.com/@PixeIFrost" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.tiktok.com/@pixelfrostofficial" target="_blank" rel="noopener">TikTok</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>&copy; 2026 PixelFrost. All rights reserved.</footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var isTr = lang === 'tr';
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+    }
+    if (new URLSearchParams(window.location.search).get('lang') === 'tr') setLang('tr');
+  </script>
+</body>
+</html>
