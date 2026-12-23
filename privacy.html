@@ -97,7 +97,7 @@
       <div class="meta">
         <strong>App:</strong> IcyPenguin (<code>com.pixelfrost.icypenguin</code>) &bull;
         <strong>Developer:</strong> PixelFrost &bull;
-        <strong>Last Updated:</strong> December 16, 2026
+        <strong>Last Updated:</strong> December 23, 2026
       </div>
 
       <p>This Privacy Policy explains how <strong>PixelFrost</strong> ("we", "us", or "our") collects, uses, and protects information when you play the mobile game <strong>IcyPenguin</strong> ("the Game").</p>
@@ -107,6 +107,7 @@
       <ul>
         <li><strong>Local &amp; Optional Cloud Game Data:</strong> Your optional in-game nickname, high scores, coins, gems, unlocked items, character progress, and settings are stored locally on your device. If you choose to sign in with Google Play Games Services, a JSON progress snapshot is synced to your Google Play Saved Games cloud storage so you can recover progress across devices.</li>
         <li><strong>Google Play Games Profile &amp; Social Data (Optional):</strong> If you sign in with Google Play Games Services v2, the Game accesses your Play Games Player ID, Gamer Name, achievement progress, leaderboard scores, and—only if you explicitly grant Friends visibility permission—your Play Games Friends list to display friend leaderboards.</li>
+        <li><strong>Online Multiplayer Session Data &amp; Moderation (Optional):</strong> If you choose to create or join a multiplayer room (powered by Photon Fusion 2 / Photon Cloud), your Google-moderated Play Games GamerTag (if signed in) or your system-assigned Player ID (<code>#IP######</code>), room/session ID, selected server region (<code>tr</code>/<code>eu</code>), and ephemeral match telemetry (character selection, position, floor, score, boss damage, and 4 preset quick emotes) are transmitted to other players in the same room. Custom local nicknames are <strong>not</strong> broadcast to other players, and there is no free-form text chat. Moderation reports submitted via Kick/Report record only the room code and opaque Player IDs via Firebase Analytics strictly for safety and abuse moderation.</li>
         <li><strong>Device &amp; Diagnostics Data:</strong> Device model, operating system version, app version, language, approximate country/region, crash logs, stack traces, and performance metrics.</li>
         <li><strong>Usage &amp; Gameplay Analytics:</strong> In-game events (such as tutorial completion, floors reached, ad placements viewed, and item unlocks) used strictly to fix bugs and balance gameplay.</li>
         <li><strong>Advertising Identifiers:</strong> Android Advertising ID (AAID) or equivalent device identifiers used by our ad partner to serve ads, measure ad performance, prevent fraud, and enforce frequency caps.</li>
@@ -122,6 +123,7 @@
         <li><strong>Google Play Billing / Unity IAP</strong> — Processes optional in-app purchases securely through the Google Play Store. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Privacy</a></li>
         <li><strong>Google Play Games Services v2 (Google LLC)</strong> — Powers optional silent sign-in, Global &amp; Friends Leaderboards, 22 Achievements, and Cloud Save (Saved Games API). <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
         <li><strong>Google Play In-App Review &amp; In-App Updates (Google LLC)</strong> — Enables native Play Store rating prompts and app update checks without leaving the Game.</li>
+        <li><strong>Photon Cloud / Photon Fusion 2 (Exit Games GmbH)</strong> — Powers optional real-time multiplayer rooms (Co-op Boss Raid, Tower Race, Survival), lobby sync, and ephemeral position/floor/score relay. <a href="https://www.photonengine.com/terms/privacyandcookiepolicy" target="_blank" rel="noopener">Photon Privacy &amp; Cookie Policy</a></li>
       </ul>
 
       <h2>3. Advertising, Consent (GDPR / UK / US) &amp; Opt-Out</h2>
@@ -133,6 +135,7 @@
       <h2>4. How We Use Information</h2>
       <ul>
         <li>To operate the Game, save your progress locally, and optionally sync saves, leaderboards, and achievements through Google Play Games Services.</li>
+        <li>To connect players in optional real-time multiplayer rooms via Photon Cloud and support Kick/Report safety moderation.</li>
         <li>To check for app updates and offer optional native Google Play rating prompts.</li>
         <li>To detect, diagnose, and fix crashes and performance issues.</li>
         <li>To measure gameplay balance and improve features.</li>
@@ -141,18 +144,18 @@
       </ul>
 
       <h2 id="data-deletion">5. Data Retention &amp; Data Deletion</h2>
-      <p>Local game data stays on your device until you clear it. You can delete all local player data—and, when signed in, your Google Play Cloud Save snapshot—at any time inside the Game via <strong>Settings &rarr; Account &rarr; Delete Account / Reset Data</strong>, or by uninstalling the Game from your device.</p>
+      <p>Local game data stays on your device until you clear it. You can delete all local player data—and, when signed in, your Google Play Cloud Save snapshot—at any time inside the Game via <strong>Profile &rarr; Account &rarr; Delete Account / Reset Data</strong>, or by uninstalling the Game from your device.</p>
       <div class="box">
         <strong>How to Delete Google Play Games Data Without Opening the Game:</strong><br />
         Open the <strong>Google Play Games</strong> app on Android &rarr; <strong>Settings</strong> &rarr; <strong>Delete Play Games account &amp; data</strong> &rarr; select <strong>IcyPenguin</strong> to erase stored cloud saves, achievements, and leaderboard entries tied to your Google account.
       </div>
-      <p>Aggregated analytics and crash diagnostics collected by Firebase and AdMob are retained in accordance with Google's standard retention schedules (typically 2 to 14 months for analytics and 90 days for crash logs). To request assistance regarding data deletion or privacy inquiries, contact us at <a href="mailto:pixelfrostgamesofficial@gmail.com">pixelfrostgamesofficial@gmail.com</a>.</p>
+      <p>Aggregated analytics and crash diagnostics collected by Firebase and AdMob are retained in accordance with Google's standard retention schedules (typically 2 to 14 months for analytics and 90 days for crash logs). Real-time multiplayer position, floor, score, and boss-sync packets routed through Photon Cloud are processed ephemerally in memory and discarded when the room closes. To request assistance regarding data deletion or privacy inquiries, contact us at <a href="mailto:pixelfrostgamesofficial@gmail.com">pixelfrostgamesofficial@gmail.com</a>.</p>
 
       <h2>6. Children's Privacy</h2>
       <p>IcyPenguin is intended for a general audience aged <strong>13 and older</strong>. We do not knowingly collect personal information from children under 13 (or the minimum digital consent age in your country). If you are a parent or guardian and believe your child has provided personal data to us, please email us at <a href="mailto:pixelfrostgamesofficial@gmail.com">pixelfrostgamesofficial@gmail.com</a> so we can promptly address the issue.</p>
 
       <h2>7. Security</h2>
-      <p>All network communications with Firebase, Google AdMob, and Google Play services are encrypted in transit using HTTPS/TLS. While no method of electronic storage or transmission is 100% secure, we follow industry-standard practices to protect your information.</p>
+      <p>All network communications with Firebase, Google AdMob, Google Play services, and Photon Cloud (DTLS/TLS/WSS) are encrypted in transit. While no method of electronic storage or transmission is 100% secure, we follow industry-standard practices to protect your information.</p>
 
       <h2>8. Changes to This Privacy Policy</h2>
       <p>We may update this Privacy Policy from time to time as we add features or comply with legal requirements. Any changes will be posted on this page with an updated "Last Updated" date.</p>
@@ -171,7 +174,7 @@
       <div class="meta">
         <strong>Uygulama:</strong> IcyPenguin (<code>com.pixelfrost.icypenguin</code>) &bull;
         <strong>Geliştirici:</strong> PixelFrost &bull;
-        <strong>Son Güncelleme:</strong> 16 Aralık 2026
+        <strong>Son Güncelleme:</strong> 23 Aralık 2026
       </div>
 
       <p>Bu Gizlilik Politikası, <strong>PixelFrost</strong> ("biz") tarafından geliştirilen <strong>IcyPenguin</strong> ("Oyun") mobil oyununu oynadığınızda bilgilerin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar.</p>
@@ -181,6 +184,7 @@
       <ul>
         <li><strong>Yerel ve İsteğe Bağlı Bulut Oyun Verileri:</strong> İsteğe bağlı oyuncu takma adı, yüksek skorlar, altın/elmas bakiyeleri, açılan eşyalar, karakter ilerlemesi ve ayarlar cihazınızda saklanır. İsteğe bağlı olarak Google Play Games ile giriş yaparsanız ilerlemenizin JSON yedeği cihazlar arası koruma için Google Play Bulut Kayıt (Saved Games) alanınızda senkronize edilir.</li>
         <li><strong>Google Play Games Profil ve Sosyal Verileri (İsteğe Bağlı):</strong> Google Play Games Services v2 ile giriş yaptığınızda Oyun yalnızca Play Games Oyuncu Kimliğinize, Oyuncu Adınıza, başarım/skor tablosu ilerlemenize ve açıkça izin vermeniz hâlinde Arkadaşlar sıralaması için arkadaş listenize erişir.</li>
+        <li><strong>Çevrimiçi Çoklu Oyuncu Oturum Verileri ve Moderasyon (İsteğe Bağlı):</strong> Bir çoklu oyuncu odası kurduğunuzda veya katıldığınızda (Photon Fusion 2 / Photon Cloud), yalnızca Google Play Games Oyuncu Adınız (oturum açıksa) veya sistem tarafından atanan Oyuncu ID'niz (<code>#IP######</code>), oda/oturum ID'niz, seçili sunucu bölgesi (<code>tr</code>/<code>eu</code>) ve geçici maç telemetrisi (karakter seçimi, konum, kat, skor, boss hasarı ve 4 sabit hızlı emote) aynı odadaki diğer oyunculara iletilir. Serbest yazılan yerel takma adlar diğer oyunculara <strong>gönderilmez</strong> ve serbest metin sohbet yoktur. At/Raporla (Kick/Report) üzerinden gönderilen moderasyon raporları yalnızca oda kodu ve anonim Oyuncu ID'leriyle Firebase Analytics'e güvenlik ve suistimal moderasyonu amacıyla kaydedilir.</li>
         <li><strong>Cihaz ve Tanılama Verileri:</strong> Cihaz modeli, işletim sistemi sürümü, oyun sürümü, dil, yaklaşık ülke/bölge, çökme günlükleri (crash logs) ve performans metrikleri.</li>
         <li><strong>Oynanış Analitikleri:</strong> Hataları gidermek ve oyun dengesini iyileştirmek amacıyla kullanılan oyun içi olaylar (eğitim tamamlanması, ulaşılan kat, reklam yerleşimleri, eşya açılışları).</li>
         <li><strong>Reklam Kimlikleri:</strong> Reklam gösterimi, performans ölçümü, dolandırıcılık önleme ve gösterim sıklığı kontrolü için kullanılan Android Reklam Kimliği (AAID).</li>
@@ -196,6 +200,7 @@
         <li><strong>Google Play Billing / Unity IAP</strong> — İsteğe bağlı uygulama içi satın alma işlemlerini güvenli biçimde Google Play üzerinden gerçekleştirir.</li>
         <li><strong>Google Play Games Services v2 (Google LLC)</strong> — İsteğe bağlı sessiz oturum açma, Global ve Arkadaşlar skor tabloları, 22 Başarım ve Bulut Kayıt (Saved Games) özelliklerini sağlar. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a></li>
         <li><strong>Google Play In-App Review &amp; In-App Updates (Google LLC)</strong> — Oyundan çıkmadan yerel Play Store puanlama ve sürüm güncelleme denetimi sunar.</li>
+        <li><strong>Photon Cloud / Photon Fusion 2 (Exit Games GmbH)</strong> — İsteğe bağlı gerçek zamanlı çoklu oyuncu odalarını (Ortak Boss Baskını, Kule Yarışı, Hayatta Kalma), lobi senkronizasyonunu ve geçici konum/kat/skor aktarımını sağlar. <a href="https://www.photonengine.com/terms/privacyandcookiepolicy" target="_blank" rel="noopener">Photon Gizlilik ve Çerez Politikası</a></li>
       </ul>
 
       <h2>3. Reklamlar, Rıza (GDPR) ve Tercih Yönetimi</h2>
@@ -207,6 +212,7 @@
       <h2>4. Bilgilerin Kullanım Amaçları</h2>
       <ul>
         <li>Oyunu çalıştırmak, ilerlemenizi cihazınızda kaydetmek ve isteğe bağlı olarak Google Play Games üzerinden bulut kayıt, skor tablosu ve başarımları eşitlemek.</li>
+        <li>İsteğe bağlı gerçek zamanlı çoklu oyuncu odalarında Photon Cloud üzerinden oyuncuları eşleştirmek ve At/Raporla güvenliğini desteklemek.</li>
         <li>Uygulama güncellemelerini denetlemek ve isteğe bağlı yerel Google Play değerlendirme istemi sunmak.</li>
         <li>Çökme ve performans sorunlarını tespit edip düzeltmek.</li>
         <li>Oyun dengesini ölçmek ve oynanışı iyileştirmek.</li>
@@ -215,18 +221,18 @@
       </ul>
 
       <h2 id="data-deletion-tr">5. Veri Saklama ve Veri Silme</h2>
-      <p>Yerel oyun verileriniz cihazınızda saklanır. Tüm yerel oyuncu verilerinizi ve (oturum açıksa) Google Play Bulut Kayıt yedeğinizi dilediğiniz zaman oyun içindeki <strong>Ayarlar &rarr; Hesap &rarr; Hesabı Sil / Veriyi Sıfırla</strong> seçeneğinden veya oyunu cihazınızdan kaldırarak silebilirsiniz.</p>
+      <p>Yerel oyun verileriniz cihazınızda saklanır. Tüm yerel oyuncu verilerinizi ve (oturum açıksa) Google Play Bulut Kayıt yedeğinizi dilediğiniz zaman oyun içindeki <strong>Profil &rarr; Hesap &rarr; Hesabı Sil / Veriyi Sıfırla</strong> seçeneğinden veya oyunu cihazınızdan kaldırarak silebilirsiniz.</p>
       <div class="box">
         <strong>Oyunu Açmadan Google Play Games Verilerini Silme:</strong><br />
         Android cihazınızda <strong>Google Play Oyunlar</strong> uygulamasını açın &rarr; <strong>Ayarlar</strong> &rarr; <strong>Play Oyunlar hesabını ve verilerini sil</strong> &rarr; <strong>IcyPenguin</strong> oyununu seçerek bulut kaydınızı, başarımlarınızı ve skor tablosu verilerinizi silebilirsiniz.
       </div>
-      <p>Firebase ve AdMob tarafından işlenen toplulaştırılmış analitik ve çökme kayıtları Google'ın standart saklama sürelerine tabidir (analitik için 2–14 ay, çökme günlükleri için 90 gün). Veri silme veya gizlilik talepleriniz için <a href="mailto:pixelfrostgamesofficial@gmail.com">pixelfrostgamesofficial@gmail.com</a> adresinden bize ulaşabilirsiniz.</p>
+      <p>Firebase ve AdMob tarafından işlenen toplulaştırılmış analitik ve çökme kayıtları Google'ın standart saklama sürelerine tabidir (analitik için 2–14 ay, çökme günlükleri için 90 gün). Photon Cloud üzerinden iletilen gerçek zamanlı konum, kat, skor ve boss senkron paketleri yalnızca maç süresince bellekte geçici olarak işlenir ve oda kapandığında silinir. Veri silme veya gizlilik talepleriniz için <a href="mailto:pixelfrostgamesofficial@gmail.com">pixelfrostgamesofficial@gmail.com</a> adresinden bize ulaşabilirsiniz.</p>
 
       <h2>6. Çocukların Gizliliği</h2>
       <p>IcyPenguin <strong>13 yaş ve üzeri</strong> genel kitle için tasarlanmıştır. 13 yaşından küçük (veya ülkenizdeki yasal dijital rıza yaşının altındaki) çocuklardan bilerek kişisel veri toplamayız. Ebeveyn veya vasiyseniz ve çocuğunuzun bize kişisel veri sağladığını düşünüyorsanız lütfen <a href="mailto:pixelfrostgamesofficial@gmail.com">pixelfrostgamesofficial@gmail.com</a> adresinden bizimle iletişime geçin.</p>
 
       <h2>7. Güvenlik</h2>
-      <p>Firebase, Google AdMob ve Google Play ile yapılan tüm ağ iletişimleri HTTPS/TLS ile şifrelenir. Verilerinizi korumak için endüstri standardı güvenlik uygulamalarını takip ediyoruz.</p>
+      <p>Firebase, Google AdMob, Google Play ve Photon Cloud (DTLS/TLS/WSS) ile yapılan tüm ağ iletişimleri aktarım sırasında şifrelenir. Verilerinizi korumak için endüstri standardı güvenlik uygulamalarını takip ediyoruz.</p>
 
       <h2>8. Politika Değişiklikleri</h2>
       <p>Yeni özellikler eklendikçe veya yasal gereklilikler değiştikçe bu Gizlilik Politikası güncellenebilir. Güncellemeler "Son Güncelleme" tarihi yenilenerek bu sayfada yayınlanır.</p>
